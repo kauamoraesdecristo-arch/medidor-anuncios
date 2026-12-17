@@ -1,20 +1,20 @@
 # Posição dos anúncios — resumo
 
-Atualizado em 2026-12-16 14:52:49 (horário local) · 510 leituras no total.
+Atualizado em 2026-12-16 20:53:12 (horário local) · 512 leituras no total.
 
 Como ler: "no topo" significa que no máximo 3 anúncios de outras lojas (fora os patrocinados) aparecem acima do primeiro anúncio nosso na lista "Mais recentes".
 
 ## Implementos agrícolas
 
-**Agora (2026-12-16 14:52:37):** posição **1ª** · **0** anúncio(s) de outras lojas acima · 20 nosso(s) na 1ª página.
+**Agora (2026-12-16 20:53:04):** posição **1ª** · **0** anúncio(s) de outras lojas acima · 20 nosso(s) na 1ª página.
 
 ### Tempo no topo (até 3 anúncios de outras lojas acima)
 
-Em 23% das 255 leituras estávamos no topo.
+Em 23% das 256 leituras estávamos no topo.
 
 | Períodos seguidos no topo | Média | Mediana | Maior |
 |---|---|---|---|
-| 59 | 30 min | 30 min | 30 min |
+| 60 | 30 min | 30 min | 30 min |
 
 **Sugestão automática:** subir a cada cerca de **30 min** mantém os anúncios no topo na maior parte do tempo. É uma estimativa pelos dados até agora; revise depois de uma semana.
 
@@ -42,7 +42,7 @@ Em 23% das 255 leituras estávamos no topo.
 | 17h | 13 | 62% | 0,5 | — |
 | 18h | 10 | 0% | 11 | — |
 | 19h | 20 | 20% | 3,6 | — |
-| 20h | 17 | 12% | 0,5 | — |
+| 20h | 18 | 17% | 0,3 | — |
 | 21h | 12 | 17% | 7,3 | — |
 | 22h | 11 | 18% | 5 | — |
 | 23h | 6 | 17% | 1 | — |
@@ -51,6 +51,7 @@ Em 23% das 255 leituras estávamos no topo.
 
 | Quando | Posição | Outras lojas acima | Nossos na página | Obs. |
 |---|---|---|---|---|
+| 12-16 20:53 | 1ª | 0 | 20 | |
 | 12-16 14:52 | 1ª | 0 | 20 | |
 | 12-16 03:59 | fora da 1ª página | ≥ 20 | 0 | |
 | 12-15 13:00 | fora da 1ª página | ≥ 20 | 0 | |
@@ -62,19 +63,18 @@ Em 23% das 255 leituras estávamos no topo.
 | 12-11 14:00 | 5ª | 4 | 16 | |
 | 12-10 21:57 | fora da 1ª página | ≥ 20 | 0 | |
 | 12-10 04:13 | fora da 1ª página | ≥ 20 | 0 | |
-| 12-09 14:50 | 1ª | 0 | 17 | |
 
 ## Tratores
 
-**Agora (2026-12-16 14:52:37):** posição **4ª** · **0** anúncio(s) de outras lojas acima · 15 nosso(s) na 1ª página.
+**Agora (2026-12-16 20:53:04):** posição **4ª** · **0** anúncio(s) de outras lojas acima · 16 nosso(s) na 1ª página.
 
 ### Tempo no topo (até 3 anúncios de outras lojas acima)
 
-Em 15% das 255 leituras estávamos no topo.
+Em 15% das 256 leituras estávamos no topo.
 
 | Períodos seguidos no topo | Média | Mediana | Maior |
 |---|---|---|---|
-| 38 | 30 min | 30 min | 30 min |
+| 39 | 30 min | 30 min | 30 min |
 
 **Sugestão automática:** subir a cada cerca de **30 min** mantém os anúncios no topo na maior parte do tempo. É uma estimativa pelos dados até agora; revise depois de uma semana.
 
@@ -102,7 +102,7 @@ Em 15% das 255 leituras estávamos no topo.
 | 17h | 13 | 46% | 2,1 | — |
 | 18h | 10 | 0% | — | — |
 | 19h | 20 | 10% | 4,3 | — |
-| 20h | 17 | 12% | 0 | — |
+| 20h | 18 | 17% | 0 | — |
 | 21h | 12 | 0% | 8,5 | — |
 | 22h | 11 | 9% | 4,5 | — |
 | 23h | 6 | 0% | 9 | — |
@@ -111,6 +111,7 @@ Em 15% das 255 leituras estávamos no topo.
 
 | Quando | Posição | Outras lojas acima | Nossos na página | Obs. |
 |---|---|---|---|---|
+| 12-16 20:53 | 4ª | 0 | 16 | |
 | 12-16 14:52 | 4ª | 0 | 15 | |
 | 12-16 03:59 | fora da 1ª página | ≥ 20 | 0 | |
 | 12-15 13:00 | fora da 1ª página | ≥ 20 | 0 | |
@@ -122,5 +123,4 @@ Em 15% das 255 leituras estávamos no topo.
 | 12-11 14:00 | fora da 1ª página | ≥ 20 | 0 | |
 | 12-10 21:57 | fora da 1ª página | ≥ 20 | 0 | |
 | 12-10 04:13 | fora da 1ª página | ≥ 20 | 0 | |
-| 12-09 14:50 | 5ª | 1 | 3 | |
 
