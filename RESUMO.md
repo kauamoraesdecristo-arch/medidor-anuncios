@@ -1,16 +1,16 @@
 # Posição dos anúncios — resumo
 
-Atualizado em 2026-12-19 00:57:44 (horário local) · 532 leituras no total.
+Atualizado em 2026-12-19 06:40:03 (horário local) · 534 leituras no total.
 
 Como ler: "no topo" significa que no máximo 3 anúncios de outras lojas (fora os patrocinados) aparecem acima do primeiro anúncio nosso na lista "Mais recentes".
 
 ## Implementos agrícolas
 
-**Agora (2026-12-19 00:57:40):** posição **11ª** · **10** anúncio(s) de outras lojas acima · 10 nosso(s) na 1ª página.
+**Agora (2026-12-19 06:39:59):** nenhum anúncio nosso nos 20 primeiros da lista. Estamos abaixo da 1ª página.
 
 ### Tempo no topo (até 3 anúncios de outras lojas acima)
 
-Em 23% das 266 leituras estávamos no topo.
+Em 23% das 267 leituras estávamos no topo.
 
 | Períodos seguidos no topo | Média | Mediana | Maior |
 |---|---|---|---|
@@ -28,7 +28,7 @@ Em 23% das 266 leituras estávamos no topo.
 | 03h | 17 | 12% | 5 | — |
 | 04h | 4 | 25% | 0 | — |
 | 05h | 17 | 0% | 4 | — |
-| 06h | 5 | 0% | — | — |
+| 06h | 6 | 0% | — | — |
 | 07h | 7 | 57% | 1,3 | — |
 | 08h | 5 | 0% | 17,5 | — |
 | 09h | 11 | 45% | 2,5 | — |
@@ -51,6 +51,7 @@ Em 23% das 266 leituras estávamos no topo.
 
 | Quando | Posição | Outras lojas acima | Nossos na página | Obs. |
 |---|---|---|---|---|
+| 12-19 06:39 | fora da 1ª página | ≥ 20 | 0 | |
 | 12-19 00:57 | 11ª | 10 | 10 | |
 | 12-18 19:51 | 1ª | 0 | 20 | |
 | 12-18 16:28 | fora da 1ª página | ≥ 20 | 0 | |
@@ -62,15 +63,14 @@ Em 23% das 266 leituras estávamos no topo.
 | 12-17 10:35 | fora da 1ª página | ≥ 20 | 0 | |
 | 12-17 03:08 | 2ª | 1 | 19 | |
 | 12-16 20:53 | 1ª | 0 | 20 | |
-| 12-16 14:52 | 1ª | 0 | 20 | |
 
 ## Tratores
 
-**Agora (2026-12-19 00:57:40):** nenhum anúncio nosso nos 20 primeiros da lista. Estamos abaixo da 1ª página.
+**Agora (2026-12-19 06:39:59):** nenhum anúncio nosso nos 20 primeiros da lista. Estamos abaixo da 1ª página.
 
 ### Tempo no topo (até 3 anúncios de outras lojas acima)
 
-Em 15% das 266 leituras estávamos no topo.
+Em 15% das 267 leituras estávamos no topo.
 
 | Períodos seguidos no topo | Média | Mediana | Maior |
 |---|---|---|---|
@@ -88,7 +88,7 @@ Em 15% das 266 leituras estávamos no topo.
 | 03h | 17 | 0% | 7 | — |
 | 04h | 4 | 25% | 0 | — |
 | 05h | 17 | 0% | — | — |
-| 06h | 5 | 0% | — | — |
+| 06h | 6 | 0% | — | — |
 | 07h | 7 | 57% | 1,3 | — |
 | 08h | 5 | 0% | — | — |
 | 09h | 11 | 18% | 2 | — |
@@ -111,6 +111,7 @@ Em 15% das 266 leituras estávamos no topo.
 
 | Quando | Posição | Outras lojas acima | Nossos na página | Obs. |
 |---|---|---|---|---|
+| 12-19 06:39 | fora da 1ª página | ≥ 20 | 0 | |
 | 12-19 00:57 | fora da 1ª página | ≥ 20 | 0 | |
 | 12-18 19:51 | 4ª | 0 | 17 | |
 | 12-18 16:28 | fora da 1ª página | ≥ 20 | 0 | |
@@ -122,5 +123,4 @@ Em 15% das 266 leituras estávamos no topo.
 | 12-17 10:35 | fora da 1ª página | ≥ 20 | 0 | |
 | 12-17 03:08 | 8ª | 4 | 12 | |
 | 12-16 20:53 | 4ª | 0 | 16 | |
-| 12-16 14:52 | 4ª | 0 | 15 | |
 
