@@ -539,3 +539,5 @@ data_hora_local,data_hora_utc,lista,status,total_anuncios,primeira_posicao,acima
 2026-12-19 15:45:39,2026-12-19T19:45:39.839Z,Tratores,fora_da_pagina,20,,,,,0,
 2026-12-19 18:57:14,2026-12-19T22:57:14.334Z,Implementos agrícolas,ok,20,1,0,0,0,20,20
 2026-12-19 18:57:14,2026-12-19T22:57:14.334Z,Tratores,ok,20,4,3,3,0,3,3
+2026-12-19 21:49:47,2026-12-20T01:49:47.833Z,Implementos agrícolas,ok,20,8,7,0,7,13,13
+2026-12-19 21:49:47,2026-12-20T01:49:47.833Z,Tratores,fora_da_pagina,20,,,,,0,
